@@ -1,0 +1,16 @@
+# Java / Maven build output
+api/target/
+*.class
+
+# Node
+web/node_modules/
+web/dist/
+web/.vite/
+npm-debug.log*
+
+# Editors and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
